@@ -1,0 +1,41 @@
+.profile__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  border: 1px solid silver;
+  border-radius: 5px;
+  padding: 10px 20px;
+  margin: 10px auto;
+  max-width: 100%;
+  width: 30%;
+  height: auto;
+}
+
+.nav__a {
+  text-decoration: none;
+  border: 2px solid silver;
+  border-radius: 5px;
+  background: red;
+  color: white;
+  padding: 5px 10px;
+  width: 200px;
+  height: 20px;
+  text-align: center;
+}
+
+.nav__a:hover {
+  transition: all .5s ease-in-out;
+  background: #B22222;
+  transform: translateY(5%);
+}
+
+.avatar {
+  border: 1px solid silver;
+  border-radius: 80px;
+  width: 80px;
+  height: 80px;
+  background: url('https://icon-library.com/images/user-profile-icon/user-profile-icon-1.jpg') no-repeat center center;
+  background-size: cover;
+}

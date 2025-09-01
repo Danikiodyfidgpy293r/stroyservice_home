@@ -1,0 +1,44 @@
+body {
+  font-family: Georgia, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.content__2 {
+  text-align: center;
+  margin: 5px auto;
+}
+
+label {
+  display: flex;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+input {
+  margin-bottom: 5px;
+  padding: 8px 10px;
+  border: 1px solive silver;
+  border-radius: 5px;
+}
+
+textarea {
+  resize: none;
+}
+
+.btn {
+  margin-top: 5px;
+  display: flex;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.container {
+  border: 1px solid silver;
+  border-radius: 5px;
+  max-width: 100%;
+  width: 60%;
+  height: auto;
+  padding: 10px 20px;
+  margin: 0 auto;
+}

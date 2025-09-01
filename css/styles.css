@@ -1,0 +1,316 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex; 
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  flex: 1;
+  gap: 50px;
+}
+
+header {
+  display: flex;
+  background: #B0C4DE;
+  height: auto;
+}
+
+.logo {
+  width: 150px;
+  height: auto;
+}
+
+.ol__navigation {
+  display: flex;
+  justify-content: space-around;
+  margin: 80px auto;
+  list-style-type: none;
+  flex: 1;
+}
+
+.li__navigation:hover {
+  transition: all .5s ease-in-out;
+  transform: scale(1.05);
+}
+
+.a__navigation {
+  text-decoration: none;
+  color: black;
+}
+
+.a__navigation:hover {
+  transition: all .5s ease-in-out;
+  color: white;
+}
+
+.content__high {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+}
+
+.container {
+  display: flex;
+  margin: 0 auto;
+  flex-direction: column;
+  padding: 10px 20px;
+  max-width: 100%;
+  width: 60%;
+  height: auto;
+}
+
+.content__2 {
+  text-align: center;
+}
+
+.content__p {
+  margin-top: 5px; 
+}
+
+.content__img {
+  display: flex;
+  margin: 0 auto;
+  max-width: 100%;
+  width: 60%;
+  height: auto;
+  border-radius: 5px;
+}
+
+/* Карточки */
+
+.card__place {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Выравнивание по центру */
+  gap: 20px; /* Расстояние между карточками */
+  padding: 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid silver;
+  border-radius: 8px;
+  padding: 15px;
+  width: 300px; /* Фиксированная ширина карточки */
+  height: 500px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* Тень для красоты */
+  background: white;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Небольшая анимация при наведении */
+}
+
+video, img {
+  display: block;
+  max-width: 100%;
+  max-height: 250px;
+  margin-bottom: 10px;
+}
+
+.description {
+  margin-top: auto;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
+
+.name__card {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.btn {
+  margin-top: 10px;
+  padding: 8px 16px;
+  cursor: pointer;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #45a049;
+}
+
+.a1 {
+  border: 1px solid silver;
+  border-radius: 5px;
+  padding: 5px 10px;
+  text-decoration: none;
+  color: white;
+}
+
+.shop__a--green {
+  background: green;
+}
+
+.shop__a--green:hover {
+  transition: all .5s ease-in-out;
+  background: #006400;
+  color: #F5F5DC;
+  transform: translateY(5%);
+}
+
+.shop__a--red {
+  background: red;
+}
+
+.shop__a--red:hover {
+  transition: all .5s ease-in-out;
+  background: #B22222;
+  color: #FFE4E1;
+  transform: translateY(5%);
+}
+
+
+/* Модальное окно */
+
+#MyModel {
+  display: none;
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+}
+
+.content_model {
+  background: white;
+  margin: 15% auto;
+  padding: 20px;
+  border: 1px solid silver;
+  border-radius: 5px;
+  max-width: 100%;
+  width: 40%;
+}
+
+.close {
+  float: right;
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.close:focus,
+.close:hover {
+  color: gray;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Форма заказов */
+
+.a_btn {
+  color: black;
+}
+.a_btn:hover,
+.a_btn:focus {
+  transition: all .5s ease-in-out;
+  color: blue;
+  text-decoration: none;
+}
+
+fieldset {
+  border-radius: 5px;
+  padding: 10px 20px;
+}
+
+.content__p {
+  text-align: center;
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #B0C4DE;
+  padding: 10px 20px;
+  margin-top: auto;
+}
+
+@media screen and (max-width: 1200px) {
+  .ol__navigation {
+    flex-direction: column;
+    align-items: center;
+    margin: 40px auto;
+  }
+
+  .content__high {
+   flex-direction: column;
+   align-items: center;
+   gap: 20px;
+  }
+
+  .container {
+    width: 80%;
+  }
+
+  .card {
+   width: 45%;
+   height: auto;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .logo {
+    width: 120px;
+  }
+
+  .ol__navigation {
+   flex-direction: column;
+   gap: 10px;
+   margin: 20px auto;
+  }
+
+  .container {
+    width: 90%;
+    padding: 10px;
+  }
+
+  .content__img {
+    width: 100%;
+  }
+
+  .card__place {
+    .flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+    height: auto;
+  }
+
+  .content_model {
+   width: 90%;
+   margin: 30% auto;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}

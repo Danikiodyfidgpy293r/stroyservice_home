@@ -1,0 +1,55 @@
+body {
+  font-family: Georgia, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  border: 1px solid silver;
+  border-radius: 5px;
+  padding: 10px 20px;
+  margin: 10px auto;
+  max-width: 100%;
+  width: 30%;
+  height: auto;
+}
+
+label {
+  display: flex;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+input {
+  border: 2px solid silver;
+  border-radius: 5px;
+  padding: 5px 10px;
+  margin-top: 5px;
+  margin-bottom: 8px;
+}
+
+button {
+  display: flex;
+  cursor: pointer;
+  padding: 5px 10px;
+  margin-top: 5px;
+}
+
+.register__p {
+  white-space: break-word;
+  min-width: 20%;
+}
+
+.register__a {
+  color: black;
+}
+
+.register__a:hover {
+  transition: all .5s ease-in-out;
+  color: blue;
+  text-decoration: none;
+}
+
